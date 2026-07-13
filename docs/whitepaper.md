@@ -9,7 +9,7 @@
 | **Affiliation** | Independent Research |
 | **Version** | 0.2.1 (editorial revision of the v0.2 hardened draft) |
 | **Date** | July 2026 |
-| **DOI** | Pending publication |
+| **DOI** | [10.5281/zenodo.21347423](https://doi.org/10.5281/zenodo.21347423) |
 | **License** | CC BY 4.0 |
 
 ---

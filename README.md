@@ -2,6 +2,8 @@
 
 **Status: Community Review Draft v0.2.1 — not yet published.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21347423.svg)](https://doi.org/10.5281/zenodo.21347423)
+
 This repository contains the working draft of *Agentic Governance & Trust
 Stack (AGTS): A Trust Infrastructure for Autonomous Economic Agents*, an
 independent technical report. Nothing here is a released specification, a
@@ -36,6 +38,16 @@ Hernán Alfredo Capucci — Independent Research.
 *Disclosure:* the author is also the author and current steward of the
 independent Agent Manifest specification. That overlap is disclosed in the
 white paper's *Editorial Note, Separation of Concerns, and Disclosure*.
+
+## Citation
+
+If you use or refer to this work, please cite it via its DOI:
+
+> Capucci, Hernán Alfredo (2026). *Agentic Governance & Trust Stack (AGTS):
+> A Trust Infrastructure for Autonomous Economic Agents* (Version 0.2.1)
+> [Working paper]. Zenodo. https://doi.org/10.5281/zenodo.21347423
+
+DOI: [10.5281/zenodo.21347423](https://doi.org/10.5281/zenodo.21347423)
 
 ## License
 

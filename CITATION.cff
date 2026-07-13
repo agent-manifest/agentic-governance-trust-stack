@@ -31,9 +31,7 @@ abstract: >-
   obligations of forensic record-keeping, situates the framework in existing
   work, states its limitations, and defends the separation between open
   standards and commercial control planes.
-# The DOI below is intentionally absent until the Zenodo deposit (ZEN-02) is
-# published. After the DOI is minted, add it here and in preferred-citation.
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.21347423"
 preferred-citation:
   type: report
   title: "Agentic Governance & Trust Stack (AGTS): A Trust Infrastructure for Autonomous Economic Agents"
@@ -48,4 +46,4 @@ preferred-citation:
   year: 2026
   month: 7
   license: CC-BY-4.0
-  # doi: "10.5281/zenodo.XXXXXXX"   # add after ZEN-02
+  doi: "10.5281/zenodo.21347423"
