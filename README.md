@@ -1,6 +1,6 @@
 # Agentic Governance & Trust Stack (AGTS)
 
-**Status: Community Review Draft v0.2.1 — not yet published.**
+**Status: Community Review Draft v0.2.1 — published on Zenodo (DOI 10.5281/zenodo.21347423).**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21347423.svg)](https://doi.org/10.5281/zenodo.21347423)
 
