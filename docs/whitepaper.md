@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Status** | Independent Technical Report — Community Review Draft v0.2.1 |
-| **Author** | Hernán Capucci |
+| **Author** | Hernán Alfredo Capucci |
 | **Affiliation** | Independent Research |
 | **Version** | 0.2.1 (editorial revision of the v0.2 hardened draft) |
 | **Date** | July 2026 |

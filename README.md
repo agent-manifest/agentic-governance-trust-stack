@@ -31,7 +31,7 @@ Engine, Runtime Enforcement Gateway, and Decision Forensics.
 
 ## Author
 
-Hernán Capucci — Independent Research.
+Hernán Alfredo Capucci — Independent Research.
 
 *Disclosure:* the author is also the author and current steward of the
 independent Agent Manifest specification. That overlap is disclosed in the

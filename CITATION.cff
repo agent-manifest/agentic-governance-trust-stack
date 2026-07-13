@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "Agentic Governance & Trust Stack (AGTS): A Trust Infrastructure for Autonomous Economic Agents"
+authors:
+  - family-names: "Capucci"
+    given-names: "Hernán Alfredo"
+    orcid: "https://orcid.org/0009-0008-7216-3032"
+    affiliation: "Independent Research"
+version: "0.2.1"
+license: CC-BY-4.0
+repository-code: "https://github.com/agent-manifest/agentic-governance-trust-stack"
+keywords:
+  - "autonomous agents"
+  - "AI governance"
+  - "agent identity"
+  - "policy enforcement"
+  - "decision forensics"
+  - "zero trust"
+  - "trust infrastructure"
+  - "agentic AI"
+abstract: >-
+  The Agentic Governance & Trust Stack (AGTS) is a five-layer architectural
+  framework for the trust and governance infrastructure required before an
+  institution grants economic authority to an autonomous agent. It is
+  organized around five questions — Declaration, Authenticity, Authority,
+  Enforcement, Accountability — and their corresponding layers: a Declaration
+  Layer, Agent Identity, a Policy Engine, a Runtime Enforcement Gateway, and
+  Decision Forensics. The report states its threat model and assumptions,
+  examines financial agents as the first high-risk domain, sketches a
+  non-normative reference architecture, addresses the data-protection
+  obligations of forensic record-keeping, situates the framework in existing
+  work, states its limitations, and defends the separation between open
+  standards and commercial control planes.
+# The DOI below is intentionally absent until the Zenodo deposit (ZEN-02) is
+# published. After the DOI is minted, add it here and in preferred-citation.
+# doi: "10.5281/zenodo.XXXXXXX"
+preferred-citation:
+  type: report
+  title: "Agentic Governance & Trust Stack (AGTS): A Trust Infrastructure for Autonomous Economic Agents"
+  authors:
+    - family-names: "Capucci"
+      given-names: "Hernán Alfredo"
+      orcid: "https://orcid.org/0009-0008-7216-3032"
+      affiliation: "Independent Research"
+  institution:
+    name: "Independent Research"
+  version: "0.2.1"
+  year: 2026
+  month: 7
+  license: CC-BY-4.0
+  # doi: "10.5281/zenodo.XXXXXXX"   # add after ZEN-02
